@@ -1,0 +1,1 @@
+# Indian Stock Market Analytics\n\nA redesigned, light-theme Streamlit dashboard for NSE stock analysis.\n\n## Run\n```bash\npip install -r requirements.txt\nstreamlit run momath.py\n```\n
